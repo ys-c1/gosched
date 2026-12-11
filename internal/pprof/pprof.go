@@ -3,9 +3,9 @@ package pprof
 
 // Sample 是一次剖析。
 type Sample struct {
-	Name    string
-	Hits    int
-	CostUs  int
+	Name   string
+	Hits   int
+	CostUs int
 }
 
 // Top 返回命中最多的样本名。
