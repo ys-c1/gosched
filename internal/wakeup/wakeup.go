@@ -3,8 +3,8 @@ package wakeup
 
 // Sample 是一次唤醒记录。
 type Sample struct {
-	IRQus   int
-	Runqus  int
+	IRQus    int
+	Runqus   int
 	Switchus int
 }
 
