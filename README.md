@@ -8,3 +8,4 @@
 | 资源限额 | cgroupcpu、cgroupmem、throttle、quota、iolat |
 | 拓扑与隔离 | numa、isolation、pin、migration |
 | 负载形态 | batch、ioq、rt |
+| 内存碎片与规整 | compact（伙伴分配器/碎片度量/内存规整/并发分配）、thp、pagecache、swap、oom、cgroupmem |
